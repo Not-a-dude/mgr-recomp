@@ -1,0 +1,48 @@
+# Local game inputs and generated game code.
+/METAL GEAR RISING REVENGEANCE
+# Private research notes: never force-add, export or publish this directory.
+/docs-private/
+/overlay/
+/lab/
+/rea-baseline-evidence.json
+# Source-only repository: local compilation/capture/media outputs stay private.
+*.py[cod]
+*.exe
+*.dll
+*.so
+*.so.*
+*.o
+*.obj
+*.a
+*.lib
+*.bc
+*.ll
+*.spv
+*.vso
+*.pso
+*.cpk
+*.dtt
+*.wem
+*.usm
+*.sav
+*.rdc
+*.core
+*.bin
+*.dat
+*.rom
+*.iso
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.dds
+*.ktx
+*.astc
+*.zip
+*.tar
+*.gz
+# Private runtime captures, generated shaders/binaries and local dependencies.
+/analysis/
+/third_party/
+__pycache__/
+/tools/bin/
